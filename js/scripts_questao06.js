@@ -13,20 +13,25 @@ formDados.addEventListener('submit', (evt)=>{
     let Peso = parseFloat(objFormDados.get('Peso'))
     let Altura = parseFloat(objFormDados.get('Altura'))
 
-    let IMC = Peso / Altura * 2
+    let IMC = Peso / Altura * Altura
+    let situação = ""
 
-    if(lado1 == lado2 && lado1 == lado3 && lado2 == lado3){
-       Tipo = "O triângulo é equilátero"
-    }else if(lado1 == lado2 || lado1 == lado3 || lado2 == lado3){
-       Tipo = "O triângulo é isóscele"
+    if(IMC <20){
+      situação = "Abaixo do peso"
+    }else if(IMC >=20 && IMC <= 25){
+      situação = "Normal"
+    }else if(IMC >25 && IMC <= 30){
+      situação = "Excesso de peso"
+    }else if(IMC >30 && IMC <=35){
+      situação = "Obesidade"
     }else{
-       Tipo = "O triângulo é escaleno"
+      situação = "Obesidade mórbida"
     }
 
 
 
 
-  divResultado.innerHTML =`O formato do triangulo é${Tipo}`
+  divResultado.innerHTML =`Seu IMC è: ${situação}`
 
 formDados.reset()
 
