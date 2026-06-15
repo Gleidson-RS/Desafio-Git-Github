@@ -9,16 +9,21 @@ formDados.addEventListener('submit', (evt)=>{
 
     const objFormDados = new FormData(formDados)
 
-    let n1 = parseFloat(objFormDados.get('num1'))
-    let n2 = parseFloat(objFormDados.get('num2'))
-    let n3 = parseFloat(objFormDados.get('num3'))
-
-     lado1 == lado2 && lado1 == lado3 && lado2 == lado3
-
-     lado1 != lado2 && lado1 != lado3 && lado2 != lado3
+    let lado1 = parseFloat(objFormDados.get('num1'))
+    let lado2 = parseFloat(objFormDados.get('num2'))
+    let lado3 = parseFloat(objFormDados.get('num3'))
 
 
-  divResultado.innerHTML =`A media do aluno ${aluno} é ${media.toFixed(2).replace('.',',')} <br> ${situação}`
+
+    if(lado1 == lado2 && lado1 == lado3 && lado2 == lado3){
+      let situação = "O triângulo é equilátero"
+    }if(lado1 != lado2 && lado1 != lado3 && lado2 != lado3){
+      let situação = "O triângulo é isóscele"
+    }else{
+      let situação = "O triângulo é escaleno"
+    }
+
+  divResultado.innerHTML =`O formato do triangulo é${situação}`
 
 
 })
