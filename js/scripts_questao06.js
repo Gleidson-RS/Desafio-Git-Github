@@ -9,11 +9,11 @@ formDados.addEventListener('submit', (evt)=>{
 
     const objFormDados = new FormData(formDados)
 
-    let lado1 = parseFloat(objFormDados.get('lado1'))
-    let lado2 = parseFloat(objFormDados.get('lado2'))
-    let lado3 = parseFloat(objFormDados.get('lado3'))
+    let Nome = parseFloat(objFormDados.get('Nome'))
+    let Peso = parseFloat(objFormDados.get('Peso'))
+    let Altura = parseFloat(objFormDados.get('Altura'))
 
-let Tipo = ""
+    let IMC = Peso / Altura * 2
 
     if(lado1 == lado2 && lado1 == lado3 && lado2 == lado3){
        Tipo = "O triângulo é equilátero"
@@ -22,6 +22,9 @@ let Tipo = ""
     }else{
        Tipo = "O triângulo é escaleno"
     }
+
+
+
 
   divResultado.innerHTML =`O formato do triangulo é${Tipo}`
 
