@@ -16,14 +16,14 @@ formDados.addEventListener('submit', (evt)=>{
 
 
     if(lado1 == lado2 && lado1 == lado3 && lado2 == lado3){
-      let situação = "O triângulo é equilátero"
-    }if(lado1 != lado2 && lado1 != lado3 && lado2 != lado3){
-      let situação = "O triângulo é isóscele"
+      let Tipo = "O triângulo é equilátero"
+    }else if(lado1 != lado2 && lado1 != lado3 && lado2 != lado3){
+      let Tipo = "O triângulo é isóscele"
     }else{
-      let situação = "O triângulo é escaleno"
+      let Tipo = "O triângulo é escaleno"
     }
 
-  divResultado.innerHTML =`O formato do triangulo é${situação}`
+  divResultado.innerHTML =`O formato do triangulo é${Tipo}`
 
 
 })
