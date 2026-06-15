@@ -9,9 +9,9 @@ formDados.addEventListener('submit', (evt)=>{
 
     const objFormDados = new FormData(formDados)
 
-    let lado1 = parseFloat(objFormDados.get('num1'))
-    let lado2 = parseFloat(objFormDados.get('num2'))
-    let lado3 = parseFloat(objFormDados.get('num3'))
+    let lado1 = parseFloat(objFormDados.get('lado1'))
+    let lado2 = parseFloat(objFormDados.get('lado2'))
+    let lado3 = parseFloat(objFormDados.get('lado3'))
 
 
 
